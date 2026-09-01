@@ -126,6 +126,9 @@ _Department of EE, BUAA. 2020.07 - 2020.09_
 ### Conference
 
 <div class="publication-list" markdown="1">
+- \[C12\] Jinming Ge, Shang Liu, **Jiawei Liang**, Shangkun Li, Afzal Ahmad, Jiang Xu, Linfeng Du and Wei Zhang. "HLSClaw: Bringing Vibe Coding to High-Level Synthesis through Skill-Based Agentic Harness", ASP-DAC, 2027. 
+- \[C11\] Haoning Jiang, Ziheng Wang, Han Wu, Xing Long, **Jiawei Liang**, Jiacheng Wang, Jianghan Wang, Zhuoli Ouyang, Wenbo An, Junmin Jiang and Wei Zhang. "GLARE: Generalizable Large-scale Analog Sizing via Reinforcement Learning with Covariance-Guided Exploration", ASP-DAC, 2027. 
+- \[C10\] Xingyu Liu, Hanwei Fan, Chaofang Ma, **Jiawei Liang**, Guangyu Hu, Jiang Xu, and Wei Zhang. "APEX-RBD: Mixed-Precision Exploration Framework for Hardware-Efficient Robot Dynamics Accelerator Design", ICCAD, 2026. 
 - \[C9\] Shangkun Li, Jinming Ge, Diyuan Tao, Zeyu Li, **Jiawei Liang**, Linfeng Du, Jiang Xu, Wei Zhang, and Cheng Tan. "NEURA: A Unified and Retargetable Compilation Framework for Coarse-Grained Reconfigurable Architectures", PLDI, 2026. [DOI](https://dl.acm.org/doi/abs/10.1145/3808285)
 - \[C8\] Shangkun Li, Cheng Tan, Zeyu Li, Jinming Ge, **Jiawei Liang**, Hao Yang, Linfeng Du, Jiang Xu, Wei Zhang. "A Cluster-Based Distributed Memory Architecture for CGRAs", DATE, 2026. [DOI](https://ieeexplore.ieee.org/abstract/document/11539358)
 - \[C7\] Xingyu Liu, **Jiawei Liang**, Yipu Zhang, Linfeng Du, Chaofang Ma, Hui Yu, Jiang Xu and Wei Zhang. "DRACO: A Hardware-Efficient Robot Rigid Body Dynamics Accelerator with Precision-Aware Quantization Framework", HPCA, 2026. [DOI](https://ieeexplore.ieee.org/abstract/document/11408528)
