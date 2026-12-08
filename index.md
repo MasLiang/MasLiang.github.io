@@ -110,15 +110,17 @@ _Department of EE, BUAA. 2020.07 - 2020.09_
 <section id="publications" class="content-section" markdown="1">
 ## Publications
 
+<p><strong>First Author<sup>*</sup> / First Student Author<sup>§</sup> / Corresponding Author<sup>†</sup></strong></p>
+
 <p class="section-action"><a href="https://scholar.google.com/citations?hl=en&user=2pbOVBcAAAAJ&view_op=list_works&sortby=pubdate">View Google Scholar profile</a></p>
 
 <div class="section-group" markdown="1">
 ### Journal
 
 <div class="publication-list" markdown="1">
-- \[J3\] Pei Lei, **Jiawei Liang**, Tong Zheng, Jun Wang, "Design space exploration for efficient quantum most-significant digit-first arithmetic", IEEE Transactions on Neural Network and Learning System (TNNLS), 2024. [DOI](https://ieeexplore.ieee.org/abstract/document/9881223/)
-- \[J2\] He Li, **Jiawei Liang**, Hongxiang Fan, Yongming Tang, "Design space exploration for efficient quantum most-significant digit-first arithmetic", IEEE Transactions on Computers (TC), 2023. [DOI](https://ieeexplore.ieee.org/abstract/document/9924609/) [code](https://github.com/MasLiang/Quantum-Adder)
-- \[J1\] Peng Lei, **Jiawei Liang**, Zhenyu Guan, Jun Wang, Tong Zheng, "Acceleration of FPGA based convolutional neural network for human activity classification using millimeter-wave radar", IEEE Access, 2019. [DOI](https://ieeexplore.ieee.org/abstract/document/8753553/)
+- \[J3\] Pei Lei, **Jiawei Liang**<sup>§</sup>, Tong Zheng, Jun Wang, "Compression of convolutional neural networks with divergent representation of filters", IEEE Transactions on Neural Network and Learning System (TNNLS), 2024. [DOI](https://ieeexplore.ieee.org/abstract/document/9881223/)
+- \[J2\] He Li, **Jiawei Liang**<sup>†</sup>, Hongxiang Fan, Yongming Tang, "Design space exploration for efficient quantum most-significant digit-first arithmetic", IEEE Transactions on Computers (TC), 2023. [DOI](https://ieeexplore.ieee.org/abstract/document/9924609/) [code](https://github.com/MasLiang/Quantum-Adder)
+- \[J1\] Peng Lei, **Jiawei Liang**<sup>§</sup>, Zhenyu Guan, Jun Wang, Tong Zheng, "Acceleration of FPGA based convolutional neural network for human activity classification using millimeter-wave radar", IEEE Access, 2019. [DOI](https://ieeexplore.ieee.org/abstract/document/8753553/)
 </div>
 </div>
 
@@ -135,9 +137,9 @@ _Department of EE, BUAA. 2020.07 - 2020.09_
 - \[C6\] Linfeng Du, **Jiawei Liang**, Jason Lau, Yuze Chi, Yutong Xie, Chunyou Su, Afzal Ahmad, Zifan He, Jake Ke, Jinming Ge, Jason Cong, Wei Zhang and Licheng Guo. "Automated Design Space Exploration in High-Level Physical Synthesis", Proceedings of the 44th IEEE/ACM International Conference on Computer-Aided Design (ICCAD), 2025. [DOI](https://ieeexplore.ieee.org/abstract/document/11240757)
 - \[C5\] Zeyu Li, Shangkun Li, Chuyi Dai, Chaofang Ma, **Jiawei Liang**, Xin Li and Wei Zhang, "Robin: RWKV accelerator using Block Circulant Matrices based on FPGA", Proceedings of the 44th IEEE/ACM International Conference on Computer-Aided Design (ICCAD), 2025. [DOI](https://ieeexplore.ieee.org/abstract/document/11240845/)
 - \[C4\] Xingyu Liu, **Jiawei Liang**, Linfeng Du, Yipu Zhang, Hanwei Fan, Chaofang Ma, Jiang Xu, Wei Zhang, "FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration", 54th International Conference on Parallel Processing (ICPP), 2025. [DOI](https://dl.acm.org/doi/pdf/10.1145/3754598.3754629)
-- \[C3\] **Jiawei Liang**, Linfeng Du, Xiaofeng Zhou, Zhe Lin, Jiang Xu, Wei Zhang, "AutoClock: Automated Clock Management for Power-Efficient HLS Designs on FPGAs", 62nd ACM/IEEE Design Automation Conference (DAC), 2025. [DOI](https://ieeexplore.ieee.org/abstract/document/11133279/) [code](https://github.com/MasLiang/AutoClock)
+- \[C3\] **Jiawei Liang**<sup>*</sup>, Linfeng Du, Xiaofeng Zhou, Zhe Lin, Jiang Xu, Wei Zhang, "AutoClock: Automated Clock Management for Power-Efficient HLS Designs on FPGAs", 62nd ACM/IEEE Design Automation Conference (DAC), 2025. [DOI](https://ieeexplore.ieee.org/abstract/document/11133279/) [code](https://github.com/MasLiang/AutoClock)
 - \[C2\] Yipu Zhang, **Jiawei Liang**, Jian Peng, Jiang Xu, Wei Zhang, "SpNeRF: Memory Efficient Sparse Volumetric Neural Rendering Accelerator for Edge Devices", Design, Automation & Test in Europe Conference & Exhibition (DATE), 2025. [DOI](https://ieeexplore.ieee.org/abstract/document/10992839/)
-- \[C1\] He Li, Hongxiang Fan, **Jiawei Liang**, "Quantum most-significant digit-first addition", 12th International Green and Sustainable Computing Conference (IGSC), 2021. [DOI](https://ieeexplore.ieee.org/abstract/document/9651595/)
+- \[C1\] He Li, Hongxiang Fan, **Jiawei Liang**<sup>†</sup>, "Quantum most-significant digit-first addition", 12th International Green and Sustainable Computing Conference (IGSC), 2021. [DOI](https://ieeexplore.ieee.org/abstract/document/9651595/)
 </div>
 </div>
 </section>
